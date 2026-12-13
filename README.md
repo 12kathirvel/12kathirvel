@@ -25,13 +25,23 @@ I'm interested in **Artificial Intelligence, Machine Learning, Data Science, web
 
 ## 🎓 Education
 
-| Institution | Qualification / Stream | Period | Academic Details |
-|---|---|---|---|
-| **Ultra College of Engineering and Technology, Madurai** | B.Tech – Artificial Intelligence and Data Science | 2025 – Present | **Current CGPA: 7.71** |
-| **Asian Matriculation and Higher Secondary School, Melur** | Higher Secondary – Mathematics and Biology | 2020 – 2025 | **SSLC: 96.2%** · **HSC: 88.5%** |
-| **Subramaniya Bharathi Matriculation Higher Secondary School, Melur** | Primary and Middle School Education | 2011 – 2020 | — |
+### Ultra College of Engineering and Technology, Madurai
+**Bachelor of Technology – Artificial Intelligence and Data Science**  
+2025 – Present
 
-**Academic Journey:** Primary & Middle School → Higher Secondary (Mathematics and Biology) → B.Tech (Artificial Intelligence and Data Science)
+---
+
+### Asian Matriculation and Higher Secondary School, Melur
+**Mathematics and Biology**  
+2020 – 2025
+
+**SSLC – 96.2% · HSC – 88.5%**
+
+---
+
+### Subramaniya Bharathi Matriculation Higher Secondary School, Melur
+**Primary and Middle School Education**  
+2011 – 2020
 ---
 
 ## 🛠️ Skills & Technologies
@@ -90,7 +100,7 @@ A CGPA calculation app that helps students calculate their results using subject
 
 **Focus:** CGPA Calculation • Education • Web Development • Android
 
-**Live version:** [CGPA Finder](https://cgpa-finder-12.vercel.app/)
+**Android App:** [Download CGPA Finder](https://drive.google.com/file/d/1f4ffMeDb8EgZ_HWP5VYvXjyHj1kRB7Ih/view?usp=drivesdk)
 
 ---
 
