@@ -15,7 +15,7 @@ I'm interested in **Artificial Intelligence, Machine Learning, Data Science, web
 - 🎓 B.Tech – Artificial Intelligence & Data Science
 - 📍 Madurai, Tamil Nadu, India
 - 📅 2025–2029
-- 📊 Current CGPA: **7.68**
+- 📊 Current CGPA: **7.71**
 - 💡 Interested in practical AI and software development
 - 🚀 Learning through hands-on projects and continuous practice
 
@@ -30,7 +30,7 @@ I'm interested in **Artificial Intelligence, Machine Learning, Data Science, web
 | **Ultra College of Engineering and Technology** | B.Tech – Artificial Intelligence & Data Science | 2025–2029 |
 | **Asian Matriculation and Higher Secondary School, Melur** | Higher Secondary (HSC) | Completed |
 
-**Current CGPA:** 7.68
+**Current CGPA:** 7.71
 
 ---
 
@@ -83,6 +83,16 @@ I'm interested in **Artificial Intelligence, Machine Learning, Data Science, web
 ---
 
 ## 🚀 Featured Projects
+
+### 📊 CGPA Finder
+
+A CGPA calculation app that helps students calculate their results using subject grades and credit values. It includes a course-wise subject catalogue and a mobile app version.
+
+**Focus:** CGPA Calculation • Education • Web Development • Android
+
+**Live version:** [CGPA Finder](https://cgpa-finder-12.vercel.app/)
+
+---
 
 ### 🤍 Kaavu Healthcare
 
@@ -206,5 +216,5 @@ This profile is where I share my learning journey, experiments and projects.
 </p>
 
 <p align="center">
-  <sub>Last updated: September 2026</sub>
+  <sub>Last updated: December 2026</sub>
 </p>
