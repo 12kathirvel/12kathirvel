@@ -25,12 +25,23 @@ I'm interested in **Artificial Intelligence, Machine Learning, Data Science, web
 
 ## 🎓 Education
 
-| Institution | Qualification | Details |
-|---|---|---|
-| **Ultra College of Engineering and Technology** | B.Tech – Artificial Intelligence & Data Science | 2025–2029 |
-| **Asian Matriculation and Higher Secondary School, Melur** | Higher Secondary (HSC) | Completed |
+### Ultra College of Engineering and Technology, Madurai
+**Bachelor of Technology – Artificial Intelligence and Data Science**  
+2025 – Present
 
-**Current CGPA:** 7.71
+---
+
+### Asian Matriculation and Higher Secondary School, Melur
+**Mathematics and Biology**  
+2020 – 2025
+
+**Grade:** SSLC – 96.2% · HSC – 88.5%
+
+---
+
+### Subramaniya Bharathi Matriculation Higher Secondary School, Melur
+**Primary and Middle School Education**  
+2011 – 2020
 
 ---
 
