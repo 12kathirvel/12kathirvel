@@ -100,6 +100,7 @@ A CGPA calculation app that helps students calculate their results using subject
 
 **Focus:** CGPA Calculation • Education • Web Development • Android
 
+**Web Version:** [CGPA Finder](https://cgpa-finder-12.vercel.app/)  
 **Android App:** [Download CGPA Finder](https://drive.google.com/file/d/1f4ffMeDb8EgZ_HWP5VYvXjyHj1kRB7Ih/view?usp=drivesdk)
 
 ---
